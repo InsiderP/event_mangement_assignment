@@ -1,0 +1,285 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+  }
+  
+  #root {
+    min-height: 100vh;
+  }
+  
+  /* Header Styles */
+  header {
+    background: white;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  }
+  
+  header strong {
+    font-size: 1.25rem;
+    color: #2563eb;
+  }
+  
+  header button {
+    padding: 0.5rem 1rem;
+    border: 1px solid #d1d5db;
+    background: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.875rem;
+    transition: all 0.2s;
+  }
+  
+  header button:hover {
+    background: #f3f4f6;
+    border-color: #9ca3af;
+  }
+  
+  header button:active {
+    background: #e5e7eb;
+  }
+  
+  /* Main Content */
+  main {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Form Styles */
+  input[type="text"],
+  input[type="datetime-local"],
+  textarea,
+  select {
+    padding: 0.625rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    font-family: inherit;
+    transition: border-color 0.2s;
+  }
+  
+  input[type="text"]:focus,
+  input[type="datetime-local"]:focus,
+  textarea:focus,
+  select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+  }
+  
+  textarea {
+    resize: vertical;
+    min-height: 80px;
+  }
+  
+  button {
+    padding: 0.625rem 1.25rem;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  button:hover {
+    background: #1d4ed8;
+  }
+  
+  button:active {
+    background: #1e40af;
+  }
+  
+  button:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+  }
+  
+  /* Table Styles */
+  table {
+    width: 100%;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  
+  thead {
+    background: #f9fafb;
+  }
+  
+  th {
+    padding: 0.75rem;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: #374151;
+    border-bottom: 2px solid #e5e7eb;
+  }
+  
+  td {
+    padding: 0.75rem;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 0.875rem;
+  }
+  
+  tbody tr:hover {
+    background: #f9fafb;
+  }
+  
+  tbody tr:last-child td {
+    border-bottom: none;
+  }
+  
+  /* Panel Styles */
+  .panel-container {
+    display: grid;
+    gap: 1.5rem;
+  }
+  
+  .form-row {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .form-grid {
+    display: grid;
+    gap: 1rem;
+  }
+  
+  .checkbox-group {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+  
+  .checkbox-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.2s;
+    user-select: none;
+  }
+  
+  .checkbox-label:hover {
+    border-color: #2563eb;
+    background: #eff6ff;
+  }
+  
+  .checkbox-label input[type="checkbox"] {
+    cursor: pointer;
+    margin: 0;
+  }
+  
+  /* Fieldset Styles */
+  fieldset {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 1.5rem;
+    background: white;
+    margin: 0;
+  }
+  
+  legend {
+    padding: 0 0.5rem;
+    font-weight: 600;
+    color: #374151;
+  }
+  
+  
+  /* Details/Summary */
+  details {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1rem;
+  }
+  
+  summary {
+    cursor: pointer;
+    font-weight: 500;
+    color: #374151;
+    padding: 0.5rem;
+  }
+  
+  summary:hover {
+    color: #2563eb;
+  }
+  
+  pre {
+    margin: 1rem 0 0 0;
+    padding: 1rem;
+    background: #f9fafb;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-size: 0.75rem;
+    line-height: 1.5;
+  }
+  
+  /* Select in table cells */
+  td select {
+    padding: 0.375rem 0.625rem;
+    font-size: 0.875rem;
+  }
+  
+  /* Edit Form in Table */
+  td fieldset {
+    margin: 0.5rem 0;
+  }
+  
+  td fieldset legend {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #2563eb;
+  }
+  
+  /* Cancel Button */
+  button[style*="background: #6b7280"] {
+    background: #6b7280 !important;
+  }
+  
+  button[style*="background: #6b7280"]:hover {
+    background: #4b5563 !important;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    main {
+      padding: 1rem;
+    }
+  
+    header {
+      padding: 1rem;
+      flex-wrap: wrap;
+    }
+  
+    table {
+      font-size: 0.75rem;
+    }
+  
+    th, td {
+      padding: 0.5rem;
+    }
+  }
+  
+  
